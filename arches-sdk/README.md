@@ -231,4 +231,4 @@ make typecheck  # mypy --strict
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE).
+AGPL-3.0-only, or a production license for closed-source products (info@soccentric.com). See [LICENSE](LICENSE).
