@@ -46,7 +46,7 @@ Run the package test command defined by `arches-sdk/pyproject.toml`; generation 
 ## Existing Documentation
 
 Python SDK leaf for the **Arches** project (NVIDIA Jetson + STM32) in the
-SiliconCentric `project-managers` fleet.
+SOCCENTRIC `project-managers` fleet.
 
 This leaf provides `arches-sdk`, a Pythonic gRPC client for the `HalService`
 endpoint exposed by `Arches-Client`. The SDK distribution package is
